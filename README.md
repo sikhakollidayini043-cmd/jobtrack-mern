@@ -113,12 +113,11 @@ Backend validation tests can be run with `cd server && npm test`.
 
 ## Screenshots
 Add screenshots after running the app:
-(<Screenshot (72).png>)
-<Screenshot (73).png>)
-(<Screenshot (74).png>)
-(<Screenshot (75).png>)
-(<Screenshot (76).png>)
-
+![alt text](<client/screenshots/Job Track Application Page.png>)
+![alt text](<client/screenshots/Adding the Application1.png>)
+![alt text](<client/screenshots/Adding the Application2.png>)
+![alt text](<client/screenshots/Adding the Application3.png>)
+![alt text](<client/screenshots/Adding the Application4.png>)
 
 ## AI development experience – Code0
 The assignment specifically requires use of the Code0 VS Code extension. Install it from:
@@ -144,5 +143,3 @@ git commit -m "Build JobTrack MERN application"
 git branch -M main
 git remote add origin https://github.com/sikhakollidayini043-cmd/jobtrack-mern.git
 git push -u origin main
-```
-Replace `YOUR-USERNAME` with your GitHub username. Confirm the repository visibility is Public and add the GitHub URL to your submission email.
