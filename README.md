@@ -113,11 +113,11 @@ Backend validation tests can be run with `cd server && npm test`.
 
 ## Screenshots
 Add screenshots after running the app:
-![alt text](<Screenshot (72).png>)
-![alt text](<Screenshot (73).png>)
-![alt text](<Screenshot (74).png>)
-![alt text](<Screenshot (75).png>)
-![alt text](<Screenshot (76).png>)
+(<Screenshot (72).png>)
+<Screenshot (73).png>)
+(<Screenshot (74).png>)
+(<Screenshot (75).png>)
+(<Screenshot (76).png>)
 
 
 ## AI development experience – Code0
