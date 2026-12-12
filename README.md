@@ -111,13 +111,29 @@ Backend validation tests can be run with `cd server && npm test`.
 - It is intended for local development; production deployment requires secure environment variables, HTTPS, rate limiting and an authenticated user model.
 - No email notifications or calendar integration are included.
 
-## Screenshots
-Add screenshots after running the app:
-![alt text](<client/screenshots/Job Track Application Page.png>)
-![alt text](<client/screenshots/Adding the Application1.png>)
-![alt text](<client/screenshots/Adding the Application2.png>)
-![alt text](<client/screenshots/Adding the Application3.png>)
-![alt text](<client/screenshots/Adding the Application4.png>)
+## 📸 Screenshots
+
+Here are the screenshots of the JobTrack application after running the project.
+
+### 1. Job Track Application Page
+
+![alt text](client/screenshots/Job Track Application Page.png)
+
+### 2. Adding the Application
+
+![alt text](client/screenshots/Adding the Application1.png)
+
+### 3. Application Details
+
+![alt text](client/screenshots/Adding the Application2.png)
+
+### 4. Application Submission
+
+![alt text](client/screenshots/Adding the Application3.png)
+
+### 5. Application Tracking
+
+![alt text](client/screenshots/Adding the Application4.png)
 
 ## AI development experience – Code0
 The assignment specifically requires use of the Code0 VS Code extension. Install it from:
