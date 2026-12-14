@@ -115,25 +115,27 @@ Backend validation tests can be run with `cd server && npm test`.
 
 Here are the screenshots of the JobTrack application after running the project.
 
-### 1. Job Track Application Page
+## Screenshots
 
-![alt text](client/screenshots/Job Track Application Page.png)
+### JobTrack Dashboard
 
-### 2. Adding the Application
+![JobTrack dashboard](screenshots/01-jobtrack-dashboard.png)
 
-![alt text](client/screenshots/Adding the Application1.png)
+### One application added
 
-### 3. Application Details
+![One application added](screenshots/02-one-application-added.png)
 
-![alt text](client/screenshots/Adding the Application2.png)
+### Two applications added
 
-### 4. Application Submission
+![Two applications](screenshots/03-two-applications.png)
 
-![alt text](client/screenshots/Adding the Application3.png)
+### Three applications added
 
-### 5. Application Tracking
+![Three applications](screenshots/04-three-applications.png)
 
-![alt text](client/screenshots/Adding the Application4.png)
+### Four applications added
+
+![Four applications](screenshots/05-four-applications.png)
 
 ## AI development experience – Code0
 The assignment specifically requires use of the Code0 VS Code extension. Install it from:
