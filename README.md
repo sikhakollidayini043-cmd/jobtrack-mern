@@ -130,7 +130,3 @@ Code0 was used as an AI development assistant during the development of JobTrack
 - User authentication and individual user accounts.
 - Reminders for interviews and follow-ups.
 - Export application records to CSV or PDF.
-
-## Author
-
-**Sikhakolli Dayini**
